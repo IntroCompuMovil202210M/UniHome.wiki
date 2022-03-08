@@ -2,7 +2,8 @@
 NetTeam es el equipo de desarrollo detrás de UniHome, formado por diferentes estudiantes de la carrera de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Sus integrantes son los mencionados abajo:
 
 ## Julian Andres Carrillo Chiquisa
- 
+ ![](https://github.com/IntroCompuMovil202210M/UniHome/blob/main/Fotos/julian.jpeg?raw=true)
+
 Estudiante de Ingeniería de Sistemas apasionado por los deportes, en especial el futbol y con interés en la música, con conocimientos de Java, C++, Python, JavaScript, HTML, CSS. Soy una persona trabajadora y siempre dispuesta al trabajo en equipo.
 
 ## Luis David Montenegro Marquinez
