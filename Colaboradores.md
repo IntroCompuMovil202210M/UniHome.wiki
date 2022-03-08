@@ -20,4 +20,6 @@ Estudiante de Ingeniería de Sistemas apasionado por los deportes, en especial e
 23 años, Estudiando en la Pontificia Universidad Javeriana, ingeniería de sistemas con énfasis en computación gráfica, una pasión inmensa por los videojuegos. Nivel de inglés C1 certificado con el IELTS. Proyecto de trabajo de grado enfocado a una aplicación móvil que narre una historia para la "Gamification" de hacer ejercicio con un enfoque en la narración de una historia fantástica. Manejo de C++, Java, HTML, bases de datos SQL y NoSQL.
 
 ## Oscar David Falla Pulido
+
+![](https://github.com/IntroCompuMovil202210M/UniHome/blob/main/Fotos/falla.jpg?raw=true)
 21 años, estudiante de doble programa (Ingeniería de sistemas e ingeniería Industrial), con experiencia en C/C++, java, python y HTML5 además del manejo de diferentes tecnologías de desarrollo y diseño digital. con enfasis en sistemas distribuidos, y especializado en diseño de contenido visual. Aficionado al cine, los libros y el dibujo.
